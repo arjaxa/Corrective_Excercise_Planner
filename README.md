@@ -110,14 +110,10 @@ The rule-based planner is the main functional part of the application, while the
 Possible improvements include:
 
 * Expanding the posture image dataset
-* Adding more subjects, environments, and viewpoints
 * Improving and retraining the posture classifier
 * Increasing the number of detectable posture conditions
 * Improving the integration between computer vision screening and exercise planning
 
-## Disclaimer
-
-This project is an educational and portfolio prototype. The computer vision screening is experimental and is not intended to provide medical diagnosis or replace professional assessment.
 
 ## Live Demo
 
